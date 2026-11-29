@@ -247,5 +247,7 @@ Staff: load-in and tech updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
